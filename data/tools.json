@@ -217,12 +217,25 @@
       "slug": "lead-cps-calculator",
       "kind": "tool",
       "status": "live",
-      "public": true,
+      "$public": "2026-12-28 비공개. 담당자 결정으로 배포에서 내렸다. 고객에게는 리드 대행 거래조건 기준표(lead-deal-benchmark)를 안내한다. 페이지 파일은 그대로 두었으므로 다시 열려면 public 을 true 로 올리고 sync_registry 를 돌린다.",
+      "public": false,
       "name": "리드 수집 대행 보수 구조 계산기",
       "card": {
         "kicker": "Fee Structure Calculator",
         "title": ["Lead", "Fee Structure"],
         "description": "리드(DB) 수집 대행의 보수를 고정 수수료·라이트 CPA·하이브리드·CPS로 나눠 놓고, 백엔드 전환율이 변할 때 대행사 수취액과 광고주 확정 1건당 비용이 어떻게 달라지는지 계산하는 도구입니다. 업종 참고 단가는 리드 단가 참고표에서 불러옵니다."
+      }
+    },
+    {
+      "slug": "lead-deal-benchmark",
+      "kind": "tool",
+      "status": "live",
+      "public": true,
+      "name": "리드 대행 거래조건 기준표",
+      "card": {
+        "kicker": "Lead Deal Guide",
+        "title": ["Lead Deal", "Guide"],
+        "description": "문의(DB) 모집 대행을 맡기기 전에, 우리 업종에 성과 보수를 검토할 수 있는지와 어떤 보수 방식이 맞는지 법령·판례를 근거로 확인하는 기준표입니다."
       }
     },
     {
