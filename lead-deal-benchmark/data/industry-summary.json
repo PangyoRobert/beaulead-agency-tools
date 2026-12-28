@@ -1,0 +1,27 @@
+{
+  "source": "https://www.i-boss.co.kr/ab-1957?category_1=CPA",
+  "collected_at": "2026-11-14",
+  "scope": "latest pages 1-11",
+  "completeness": "partial",
+  "pages_checked": 11,
+  "posts_checked": 220,
+  "metric": "site-labelled industry per post",
+  "counts": {
+    "병원": 42,
+    "법률": 41,
+    "렌탈": 23,
+    "기타": 22,
+    "인터넷서비스": 18,
+    "금융": 17,
+    "전문서비스": 13,
+    "일반소비재": 11,
+    "뷰티": 9,
+    "식/음료": 8,
+    "교육": 6,
+    "IT제품": 3,
+    "엔터테인먼트": 3,
+    "웨딩": 2,
+    "앱서비스": 1,
+    "쇼핑": 1
+  }
+}

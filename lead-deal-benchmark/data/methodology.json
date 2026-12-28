@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "collected_at": "2026-11-14",
+  "method": "A browser session visited each of the latest 11 paginated list pages and counted the industry label rendered for every listing.",
+  "coverage": { "pages": [1,2,3,4,5,6,7,8,9,10,11], "posts_per_page": [20,20,20,20,20,20,20,20,20,20,20], "total_posts": 220 },
+  "included": ["site-labelled industry", "public listing title and summary used for qualitative requirement review"],
+  "excluded": ["member-only details", "contact information", "actual contracted price", "actual performance", "older pages beyond page 11"],
+  "limitations": [
+    "This is not a complete crawl of the board.",
+    "Repeated recruitment posts are still separate posts in the industry count.",
+    "A listing can mention multiple industries while having one site-labelled industry.",
+    "Advertiser asking prices are not market-clearing contract prices."
+  ]
+}
